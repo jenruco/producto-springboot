@@ -1,0 +1,18 @@
+package com.jenruco.productos.producto.dto;
+
+import java.math.BigDecimal;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class ProductoReqDto {
+    private String nombre;
+    private BigDecimal precio;
+    private BigDecimal stock;
+}
